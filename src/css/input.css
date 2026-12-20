@@ -1,1 +1,16 @@
 @import "tailwindcss";
+
+
+@theme {
+    --color-burgunder: #800020;
+    --color-light: #F4F3EE;
+    --color-jet-black: 232c33;
+}
+
+body {
+    color: var(--color-jet-black);
+}
+
+h1 {
+    font-size: x-large;
+}
