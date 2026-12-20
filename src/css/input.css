@@ -9,6 +9,7 @@
 
 body {
     color: var(--color-jet-black);
+    font-size: large;
 }
 
 h1 {
